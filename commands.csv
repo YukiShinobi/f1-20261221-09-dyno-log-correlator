@@ -1,0 +1,9 @@
+control_ms,run,command,rpm
+100,A,start,3000
+350,A,set,5500
+500,A,trip,
+750,A,start,2500
+900,A,stop,
+1200,B,start,3400
+1380,B,set,4200
+1450,B,trip,
