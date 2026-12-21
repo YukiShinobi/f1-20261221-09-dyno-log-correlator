@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 210" role="img" aria-label="Coolant rises 120 ms before the trip">
+<rect width="840" height="210" rx="16" fill="#100b10"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#fff5e9" font-size="16">
+<text x="34" y="36" letter-spacing="2">RUN A   /   CONTROLLER TIME</text>
+<rect x="400" y="66" width="375" height="86" fill="#54132d"/>
+<path d="M40 110H775" stroke="#ff416f" stroke-width="3"/>
+<g fill="#ff416f"><circle cx="175" cy="110" r="6"/><circle cx="220" cy="110" r="6"/><circle cx="400" cy="110" r="8"/><circle cx="775" cy="110" r="6"/></g>
+<text x="175" y="90" text-anchor="end">5,500 rpm · 350</text>
+<text x="220" y="144" text-anchor="middle">Coolant · 380</text>
+<text x="412" y="91">Trip · 500</text>
+<text x="758" y="140" text-anchor="end">Restart · 750</text>
+<path d="M220 158v9H400v-9" stroke="#ff416f" fill="none"/>
+<text x="310" y="191" text-anchor="middle">120 ms</text>
+</g></svg>
